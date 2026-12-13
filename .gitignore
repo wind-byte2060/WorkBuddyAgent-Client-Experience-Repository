@@ -19,3 +19,6 @@
 
 # 全库结构化索引（生成物缓存，源 .md 优先，内容变化后重跑生成脚本）
 libmeta.json
+
+# 全库检索面（派生生成物缓存，源 .md 优先，重跑 99-附件/tools/kb_index.py build；单一真相源 §7.3，同 libmeta 先例）
+kb.sqlite
