@@ -6,6 +6,7 @@ date: 2026-12-04
 updated: 2026-12-05
 status: active
 tags: [case, lesson, knowledge-base, git, obsidian, mobile, agent-failure]
+sources: 见正文「事实与证据」段（2026-12-04 现场记录）
 ---
 
 # WorkBuddy 经验库建仓与首次同步踩坑（Agent 反复给错方案）
