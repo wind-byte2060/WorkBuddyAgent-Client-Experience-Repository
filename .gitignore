@@ -22,3 +22,6 @@ libmeta.json
 
 # 全库检索面（派生生成物缓存，源 .md 优先，重跑 99-附件/tools/kb_index.py build；单一真相源 §7.3，同 libmeta 先例）
 kb.sqlite
+
+# 规则台账（派生生成物，重跑 99-附件/tools/rule_ledger.py；同 libmeta 先例）
+rule_ledger.json
